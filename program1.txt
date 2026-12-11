@@ -1,1 +1,2 @@
 My first Git practical
+This is a stashed change

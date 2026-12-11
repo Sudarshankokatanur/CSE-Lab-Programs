@@ -1,1 +1,2 @@
 Work done in feature branch
+Practical 5 merge example
